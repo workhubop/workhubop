@@ -79,20 +79,6 @@ Currently exploring AI-augmented development workflows using the **OpenAI** and 
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=olehpiiak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="160" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=olehpiiak&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="160" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=olehpiiak&theme=tokyonight&hide_border=true" height="160" />
-</div>
-
----
-
 ## 🏆 Career Highlights
 
 | Company | Role | Impact |
